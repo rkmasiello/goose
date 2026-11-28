@@ -211,6 +211,18 @@
     ]
   },
   {
+    "id": "dealport-mcp",
+    "name": "Dealport",
+    "description": "Cited US private company, commercial building, 50-state parcel, and verified owner intelligence across 28M+ companies",
+    "url": "https://app.dealport.com/api/mcp",
+    "type": "streamable-http",
+    "link": "https://github.com/Dealport-HQ/dealport",
+    "installation_notes": "Connect via Streamable HTTP (https://app.dealport.com/api/mcp) or npx -y dealport mcp serve. Keyless preview_companies costs $0.00; API Pro accounts start with a $5.00 free balance.",
+    "is_builtin": false,
+    "endorsed": false,
+    "environmentVariables": []
+  },
+  {
     "id": "code_execution",
     "name": "Code Mode",
     "description": "Execute JavaScript code to interact with MCP tools efficiently",
